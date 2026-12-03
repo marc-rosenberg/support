@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — The Exodus</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f7f5f0;
+    --fg: #1c1a24;
+    --muted: #55515f;
+    --accent: #7a5a1e;
+    --rule: #ddd6c8;
+    --btn-fg: #fffaf0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14121a;
+      --fg: #ece8dc;
+      --muted: #b2ac9e;
+      --accent: #e8bd6a;
+      --rule: #332f3d;
+      --btn-fg: #1c1a24;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+  h1 { font-size: 1.6rem; margin: 0 0 0.25rem; }
+  .sub { color: var(--muted); margin: 0 0 2rem; }
+  h2 { font-size: 1.05rem; margin: 2rem 0 0.5rem; color: var(--accent); }
+  p { margin: 0 0 1rem; }
+  a { color: var(--accent); }
+  .button {
+    display: inline-block;
+    margin: 0.5rem 0 0.75rem;
+    padding: 0.85rem 1.6rem;
+    border-radius: 10px;
+    background: var(--accent);
+    color: var(--btn-fg);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .button:hover, .button:focus-visible { filter: brightness(1.08); }
+  .email { color: var(--muted); font-size: 0.95rem; }
+  ul { padding-left: 1.2rem; margin: 0 0 1rem; }
+  hr { border: none; border-top: 1px solid var(--rule); margin: 2.5rem 0 1.5rem; }
+  footer { color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Support</h1>
+  <p class="sub">The Exodus: A Journey Out of Egypt — for iPhone, iPad and Mac</p>
+
+  <h2>Contact us</h2>
+  <p>Questions, a bug to report, or feedback on the game? Send an email and we'll get back to you.</p>
+  <a class="button" href="mailto:marc@osmsolutions.com?subject=The%20Exodus%20support">Email support</a>
+  <p class="email">or write to <a href="mailto:marc@osmsolutions.com">marc@osmsolutions.com</a></p>
+
+  <h2>When reporting a problem</h2>
+  <p>It helps to include:</p>
+  <ul>
+    <li>Your device (for example, iPhone 18 Pro, iPad, or Mac) and its OS version</li>
+    <li>The app version, shown in the corner of the title screen</li>
+    <li>The chapter or scene you were in, and what happened</li>
+  </ul>
+
+  <h2>Controls</h2>
+  <p>On iPhone and iPad, put a thumb anywhere on the scene and slide left or right to walk; lift it to stop. Tap <strong>TALK</strong> to talk, use the staff, or advance dialogue. On Mac, use the arrow keys (or A / D) to walk and Space or Enter to talk.</p>
+
+  <hr>
+  <footer>
+    <a href="https://marc-rosenberg.github.io/journey-out-of-egypt/privacy/">Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>
